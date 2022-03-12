@@ -2,6 +2,8 @@ Welcome to the apigee-cicd wiki!
 
 This wiki contains sample implementation and tools for CI/CD pipelines for Apigee Edge and X/hybrid.
 
+Simple Apigee proxy deployment using main pipeline solutions:
+
 |  Pipeline |  Link |  
 |---|---|
 |  Azure Pipeline | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Azure-Pipeline) | 
@@ -10,6 +12,8 @@ This wiki contains sample implementation and tools for CI/CD pipelines for Apige
 |  GitLab | [My GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
 |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline) | 
 |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
+
+Complementary tools:
 
 |  Tool |  Link |  
 |---|---|
