@@ -14,4 +14,4 @@ This wiki contains sample implementation and tools for CI/CD pipelines for Apige
 |  Tool |  Link |  
 |---|---|
 |  CICD Pipeline for SharedFlows | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-sharedflow-pipeline) | 
-|  Apigee X ENvironment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | 
+|  Apigee X Environment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | 
