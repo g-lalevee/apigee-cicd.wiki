@@ -23,4 +23,5 @@ Complementary tools:
 
 |  Tool |  Link |  
 |---|---|
-|  CICD Pipeline for SharedFlows | ![xx](https://raw.githubusercontent.com/phylus-alpha/phylus/master/images/github.png) | 
+|  CICD Pipeline for SharedFlows | [[https://raw.githubusercontent.com/phylus-alpha/phylus/master/images/github.png|width=30px]]  | 
+
