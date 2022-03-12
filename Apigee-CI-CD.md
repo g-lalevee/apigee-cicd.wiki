@@ -1,6 +1,6 @@
 Welcome to the apigee-cicd wiki!
 
-This wiki contains sample implementation and tools for CI/CD pipelines for Apigee Edge and X/hybrid.
+This wiki contains links to sample Apigee CI/CD implementations and tools, for Apigee Edge and X/hybrid.
 
 Simple Apigee proxy deployment using main pipeline solutions:
 
