@@ -4,14 +4,14 @@ This wiki contains sample implementation and tools for CI/CD pipelines for Apige
 
 |  Pipeline |  Link |  
 |---|---|
-|  Azure Pipeline | [GitHub](https://github.com/g-lalevee/Apigee-Simple-Azure-Pipeline) | 
-|  CircleCI |  [GitHub](https://github.com/g-lalevee/Apigee-Simple-CircleCI-Pipeline) | 
-|  GitHub | [GitHub](https://github.com/g-lalevee/Apigee-Simple-Github-Pipeline)  |
-|  GitLab | [GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
+|  Azure Pipeline | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Azure-Pipeline) | 
+|  CircleCI |  [My GitHub](https://github.com/g-lalevee/Apigee-Simple-CircleCI-Pipeline) | 
+|  GitHub | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Github-Pipeline)  |
+|  GitLab | [My GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
 |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline) | 
 |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
 
 |  Tool |  Link |  
 |---|---|
-|  CICD Pipeline for SharedFlows | https://github.com/apigee/devrel/tree/main/references/cicd-sharedflow-pipeline | 
-|  Apigee X ENvironment Selector | https://github.com/g-lalevee/apigee-envselector | 
+|  CICD Pipeline for SharedFlows | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-sharedflow-pipeline) | 
+|  Apigee X ENvironment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | 
