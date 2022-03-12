@@ -4,16 +4,18 @@ This wiki contains sample implementation and tools for CI/CD pipelines for Apige
 
 Simple Apigee proxy deployment using main pipeline solutions:
 
-|  Pipeline |  Link |  
-|---|---|
-|  Azure Pipeline | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Azure-Pipeline) | 
-|  CircleCI |  [My GitHub](https://github.com/g-lalevee/Apigee-Simple-CircleCI-Pipeline) | 
-|  GitHub | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Github-Pipeline)  |
-|  GitLab | [My GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
-|  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline) | 
-|  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
+||  Pipeline |  Link |  
+|---|---|---|
+|<img src="https://cdn.iconscout.com/icon/free/png-256/azure-devops-3628645-3029870.png" width="30"> |  Azure Pipeline | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Azure-Pipeline) | 
+|<img src="https://a.slack-edge.com/80588/img/plugins/circleci/service_512.png" width="30"> |  CircleCI |  [My GitHub](https://github.com/g-lalevee/Apigee-Simple-CircleCI-Pipeline) | 
+|<img src="https://raw.githubusercontent.com/phylus-alpha/phylus/master/images/github.png" width="30"> |  GitHub | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Github-Pipeline)  |
+|<img src="https://about.gitlab.com/images/logo.png" width="30"> |  GitLab | [My GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
+|<img src="https://avatars.githubusercontent.com/u/38220399?s=200&v=4" width="30"> |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline) | 
+|<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/1200px-Jenkins_logo.svg.png" width="30"> |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
 
 Complementary tools:
+
+ 
 
 |  Tool |  Link |  
 |---|---|
@@ -21,7 +23,4 @@ Complementary tools:
 |  Apigee X Environment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | 
 
 
-|  Tool |  Link |  
-|---|---|
-|  CICD Pipeline for SharedFlows | [[https://raw.githubusercontent.com/phylus-alpha/phylus/master/images/github.png|width=30px]]  | 
 
