@@ -11,5 +11,3 @@ This wiki contains sample implementation and tools for CI/CD pipelines for Apige
 |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline) | 
 |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
 
-
-
