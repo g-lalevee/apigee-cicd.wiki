@@ -1,5 +1,11 @@
 Welcome to the apigee-cicd wiki!
 
+***
+
+**This is not an official Google product.**<BR>This implementation is not an official Google product, nor is it part of an official Google product. Support is available on a best-effort basis via GitHub.
+
+***
+
 This wiki contains links to sample Apigee CI/CD implementations and tools, for Apigee Edge and X/hybrid.
 
 Simple Apigee proxy deployment using main pipeline solutions:
