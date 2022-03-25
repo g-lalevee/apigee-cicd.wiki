@@ -8,7 +8,7 @@
 
 <BR>
 
-## Welcome to the apigee-cicd wiki!
+## <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="40"/> Welcome to the apigee-cicd wiki! 
 
 This wiki contains links to sample Apigee CI/CD implementations and tools, for [Apigee Edge/OPDK](https://docs.apigee.com/), [Apigee X/hybrid](https://cloud.google.com/apigee/docs/) + Apigee [Integration](https://cloud.google.com/apigee/docs/api-platform/integration/what-is-apigee-integration) & [Connectors](https://cloud.google.com/apigee/docs/api-platform/connectors/about-connectors).
 
@@ -46,6 +46,6 @@ Simple Apigee proxy deployment using main pipeline solutions:
 
 |  Tool |  Link |  
 |---|---|
-|  Apigee acidt (Apigee Connection and Integration Deployment Tool) | [My GitHub](https://github.com/g-lalevee/apigee-acidt | 
+|  Apigee acidt (Apigee Connection and Integration Deployment Tool) | [My GitHub](https://github.com/g-lalevee/apigee-acidt) | 
 
 
