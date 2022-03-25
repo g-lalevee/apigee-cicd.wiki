@@ -26,26 +26,26 @@ Simple Apigee proxy deployment using main pipeline solutions:
 |<img src="https://a.slack-edge.com/80588/img/plugins/circleci/service_512.png" width="30"> |  CircleCI |  [My GitHub](https://github.com/g-lalevee/Apigee-Simple-CircleCI-Pipeline) | 
 |<img src="https://raw.githubusercontent.com/phylus-alpha/phylus/master/images/github.png" width="30"> |  GitHub | [My GitHub](https://github.com/g-lalevee/Apigee-Simple-Github-Pipeline)  |
 |<img src="https://about.gitlab.com/images/logo.png" width="30"> |  GitLab | [My GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
-|<img src="https://avatars.githubusercontent.com/u/38220399?s=200&v=4" width="30"> |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline) | 
-|<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/1200px-Jenkins_logo.svg.png" width="30"> |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
+|<img src="https://avatars.githubusercontent.com/u/38220399?s=200&v=4" width="30"> |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/> | 
+|<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/1200px-Jenkins_logo.svg.png" width="30"> |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/>   |
 
 <BR>
 
 ##  Apigee Complementary tools
  
 
-|  Tool |  Link |  
-|---|---|
-|  CICD Pipeline for SharedFlows | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-sharedflow-pipeline) | 
-|  Apigee X Environment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | 
+|  Tool |  Link | Description | 
+|---|---|---|
+|  CICD Pipeline for SharedFlows | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-sharedflow-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/>  |  CI/CD pipeline for Apigee sharedflow using the Apigee Deploy Maven Plugin |
+|  Apigee X Environment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | Select CI/CD pipeline target environment from an Environment Group |
 
 <BR>
 
 ## Apigee Integration (and Apigee Connectors)
  
 
-|  Tool |  Link |  
-|---|---|
-|  Apigee acidt (Apigee Connection and Integration Deployment Tool) | [My GitHub](https://github.com/g-lalevee/apigee-acidt) | 
+|  Tool |  Link | Description |
+|---|---|---|
+|  Apigee acidt | [My GitHub](https://github.com/g-lalevee/apigee-acidt) | Apigee Connection and Integration Deployment Tool |
 
 
