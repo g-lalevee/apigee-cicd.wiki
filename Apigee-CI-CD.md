@@ -9,6 +9,7 @@ Welcome to the apigee-cicd wiki!
 This wiki contains links to sample Apigee CI/CD implementations and tools, for Apigee Edge and X/hybrid.
 
 <BR>
+
 ##  Apigee 
 
 Simple Apigee proxy deployment using main pipeline solutions:
@@ -23,6 +24,7 @@ Simple Apigee proxy deployment using main pipeline solutions:
 |<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/1200px-Jenkins_logo.svg.png" width="30"> |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  |
 
 <BR>
+
 ##  Apigee Complementary tools
  
 
@@ -32,6 +34,7 @@ Simple Apigee proxy deployment using main pipeline solutions:
 |  Apigee X Environment Selector | [My GitHub](https://github.com/g-lalevee/apigee-envselector) | 
 
 <BR>
+
 ## Apigee Integration (and Apigee Connector)
  
 
