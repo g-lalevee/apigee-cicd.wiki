@@ -1,6 +1,6 @@
 [![Generic badge](https://img.shields.io/badge/status-work--in--progress-important.svg)](https://shields.io/) 
 
-Welcome to the apigee-cicd wiki!
+## Welcome to the apigee-cicd wiki!
 
 This wiki contains links to sample Apigee CI/CD implementations and tools, for [Apigee Edge/OPDK](https://docs.apigee.com/), [Apigee X/hybrid](https://cloud.google.com/apigee/docs/) + Apigee [Integration](https://cloud.google.com/apigee/docs/api-platform/integration/what-is-apigee-integration) & [Connectors](https://cloud.google.com/apigee/docs/api-platform/connectors/about-connectors).
 
