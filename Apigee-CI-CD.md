@@ -41,7 +41,7 @@ Simple Apigee proxy deployment using main pipeline solutions:
 
 <BR>
 
-## Apigee Integration (and Apigee Connection)
+## Apigee Integration (and Apigee Connectors)
  
 
 |  Tool |  Link |  
