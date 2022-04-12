@@ -18,7 +18,7 @@ This wiki contains links to sample Apigee CI/CD implementations and tools, for [
 
 ##  Apigee 
 
-Simple Apigee proxy deployment using main pipeline solutions:
+Simple Apigee **Programmable** proxy deployment using main pipeline solutions:
 
 ||  Pipeline |  Link |  
 |---|---|---|
@@ -28,6 +28,14 @@ Simple Apigee proxy deployment using main pipeline solutions:
 |<img src="https://about.gitlab.com/images/logo.png" width="30"> |  GitLab | [My GitLab](https://gitlab.com/clalevee/apigee-simple-gitlab_ci-pipeline-v2)  | 
 |<img src="https://avatars.githubusercontent.com/u/38220399?s=200&v=4" width="30"> |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/> | 
 |<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/1200px-Jenkins_logo.svg.png" width="30"> |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/>   |
+
+<BR>
+
+Simple Apigee **Configurable** proxy deployment using main pipeline solutions:
+
+||  Pipeline |  Link |  
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/phylus-alpha/phylus/master/images/github.png" width="30"> |  GitHub | [My GitHub](https://github.com/g-lalevee/Apigee-Configurable-Simple-GitHub-Pipeline)  |
 
 <BR>
 
