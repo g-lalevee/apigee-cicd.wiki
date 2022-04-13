@@ -29,15 +29,11 @@ Simple Apigee proxy deployment using main pipeline solutions:
 |<img src="https://avatars.githubusercontent.com/u/38220399?s=200&v=4" width="30"> |  Google Cloud Build | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/> | 
 |<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jenkins_logo.svg/1200px-Jenkins_logo.svg.png" width="30"> |  Jenkins | [Apigee DevRel GitHub](https://github.com/apigee/devrel/tree/main/references/cicd-pipeline)  <img src="https://solutions.appsheet.com/hubfs/ApigeeAPIPlatform-512-color.svg" alt="logo" width="20"/>   |
 
-<BR>
 
----
-**NOTE** 
-
-Configurable API proxies feature is currently in Preview.
-With Configurable API proxies, API developers can quickly create and deploy a lightweight proxy using a declarative configuration model. In the configurable proxy configuration model, users specify the intended behaviour of the proxy, instead of the sequential instructions required produce the behaviour.
+(1) Configurable API proxies feature is currently in Preview.<BR>
+With Configurable API proxies, API developers can quickly create and deploy a lightweight proxy using a declarative configuration model.<BR>
 See [Apigee Documentation](https://cloud.google.com/apigee/docs/api-platform/develop/configurable-api-proxies).
----
+
 
 <BR>
 
