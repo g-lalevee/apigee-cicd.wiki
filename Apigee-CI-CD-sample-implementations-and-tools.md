@@ -34,7 +34,7 @@ Simple Apigee proxy deployment using main pipeline solutions:
 With Configurable API proxies, API developers can quickly create and deploy a lightweight proxy using a declarative configuration model.<BR>
 See [Apigee Documentation](https://cloud.google.com/apigee/docs/api-platform/develop/configurable-api-proxies).
 
-(2) End to end deployment and testing of Google BigQuery [Apigee Connector](https://cloud.google.com/apigee/docs/api-platform/connectors/about-connectors), [Apigee Integration](https://cloud.google.com/apigee/docs/api-platform/integration/what-is-apigee-integration) and an Apigee Proxy.
+(2) End to end deployment and testing of an [Apigee Connector](https://cloud.google.com/apigee/docs/api-platform/connectors/about-connectors) (Google BigQuery), an [Apigee Integration](https://cloud.google.com/apigee/docs/api-platform/integration/what-is-apigee-integration) workflow and an Apigee Proxy.
 
 <BR>
 
